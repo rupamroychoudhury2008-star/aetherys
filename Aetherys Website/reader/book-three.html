@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="An offline illustrated reading edition of Aetherys, Book Three.">
+<meta name="theme-color" content="#e7e5df">
+<title>Where the Sky Unravels · Aetherys</title>
+<link rel="stylesheet" href="style.css?v=story-covers">
+<script defer src="book-three.js"></script>
+<script defer src="narrator.js"></script>
+<script defer src="reader.js?v=story-covers"></script>
+</head>
+<body data-edition="three">
+<a class="skip" href="#main" id="skip-link">Skip to reading</a>
+<header class="top">
+<a class="brand" href="#home" aria-label="Aetherys cover"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-3.5-2-7-2-10-1v13c4-1 7.5 0 10 2 2.5-2 6-3 10-2V5c-3-1-6.5-1-10 1Zm0 0v14"/></svg><span>Aetherys</span></a>
+<nav class="tools" aria-label="Reading tools">
+<button id="listen" aria-haspopup="dialog">Listen</button>
+<button id="menu" aria-expanded="false" aria-controls="shelf">Contents</button>
+<button id="settings" aria-haspopup="dialog"><span aria-hidden="true">Aa</span><span class="wide"> Text</span></button>
+<button id="theme" aria-label="Switch to dark mode">Dark</button>
+</nav>
+</header>
+<div class="progress" aria-hidden="true"><i id="bar"></i></div>
+<div class="layout">
+<aside class="shelf" id="shelf"><div class="shelf-in"><div class="eyebrow">READING EDITION</div><h2>Where the Sky Unravels</h2><nav id="links" aria-label="Table of contents"></nav><div class="shelf-end">AETHERYS <span>•</span> ELDORIA</div></div></aside>
+<main id="main" tabindex="-1"><noscript>This reader needs JavaScript to show the book.</noscript><div id="view"></div></main>
+</div>
+<footer class="foot"><span>AETHERYS · OFFLINE READING EDITION</span><span id="progressLabel"></span></footer>
+<dialog id="prefs" aria-labelledby="prefsTitle"><form method="dialog"><button class="close" aria-label="Close reading settings">×</button></form><h2 id="prefsTitle">Make it yours</h2><p>Reading settings are saved on this device.</p>
+<label for="size">Text size <output id="sizeText"></output></label><input type="range" id="size" min="17" max="27" step="1">
+<label for="spacing">Line spacing</label><select id="spacing"><option value="1.65">Standard</option><option value="1.85">Relaxed</option><option value="2.05">Extra space</option></select>
+<label class="check"><input type="checkbox" id="focus"> Hide the chapter index</label>
+<label class="check"><input type="checkbox" id="sans"> Use a sans-serif reading font</label>
+</dialog>
+<dialog id="sounds" aria-labelledby="soundTitle"><form method="dialog"><button class="close" aria-label="Close ambience settings">×</button></form><h2 id="soundTitle">Reading ambience</h2><p>Sound only starts when you choose it.</p><fieldset><legend>Soundscape</legend><label><input type="radio" name="mood" value="quiet" checked> Quiet</label><label><input type="radio" name="mood" value="rain"> Rain at the window</label><label><input type="radio" name="mood" value="river"> Riverside</label></fieldset><label for="volume">Volume</label><input type="range" id="volume" min="0" max="1" step=".01" value=".28"><p id="soundStatus" role="status"></p></dialog>
+<dialog id="narration" aria-labelledby="narrationTitle">
+<form method="dialog"><button class="close" aria-label="Close read-aloud controls">×</button></form>
+<h2 id="narrationTitle">Read aloud</h2>
+<p>One device voice reads the original book text.</p>
+<label for="listen-scope">Start reading</label>
+<select id="listen-scope">
+<option value="here">From my place on this page</option>
+<option value="chapter">This chapter from the beginning</option>
+<option value="book">Whole book from Chapter One</option>
+</select>
+<div class="listen-actions">
+<button type="button" class="primary" id="speak-start">Play</button>
+<button type="button" id="speak-pause" disabled>Pause</button>
+<button type="button" id="speak-stop" disabled>Stop</button>
+</div>
+<p id="listen-state" role="status">Ready.</p>
+</dialog>
+<div id="announce" class="sr" role="status"></div>
+</body></html>

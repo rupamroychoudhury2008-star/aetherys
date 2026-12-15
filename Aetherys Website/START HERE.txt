@@ -1,0 +1,39 @@
+AETHERYS SAGA — OFFLINE WEBSITE
+================================
+1. Extract the entire ZIP. On Windows, right-click it and choose Extract All.
+2. Open the extracted Aetherys Website folder and double-click index.html.
+   If asked which app to use, choose Microsoft Edge, Chrome, or Firefox.
+3. Choose a book on the shelf or open Maps under World Archive.
+
+No installation, internet connection, or ChatGPT sign-in is needed to browse
+the shelf, read the books, open the maps, or use the bundled rain and river sounds.
+Keep the folders together. Do not open index.html from inside the ZIP viewer.
+
+CONTENTS
+- Book One: The Oaths of Eldoria (including the preface)
+- Book Two: The Road of Missing Names
+- Book Three: Where the Sky Unravels
+- Book Four: The Shore We Leave Behind
+- 36 revised chapters and their illustrations, four covers, six zoomable maps,
+  the visual World Archive, and the reference PDFs
+- All the editable HTML, CSS, JavaScript, and assets needed to run the site
+
+READING SETTINGS AND AUDIO
+Read-aloud uses one English voice installed on your device. It needs a browser
+that exposes a local system voice; this package doesn't contain synthesized
+audiobook files. Reading progress and preferences are stored by the browser.
+With file:// pages, browsers may store these separately for each page, or
+prevent saving. Your hosted reading progress is not transferred to this copy.
+
+OPTIONAL: RUN THROUGH A LOCAL SERVER
+If you already have Python 3, open a terminal in the extracted Aetherys Website
+folder and run:
+  Windows: py -3 -m http.server 8765 --bind 127.0.0.1
+  macOS / Linux: python3 -m http.server 8765 --bind 127.0.0.1
+Then open http://127.0.0.1:8765/ in your browser. Keep the terminal open while
+reading. Press Ctrl+C in that terminal to stop the server. This is optional;
+if a browser extension blocks localhost, open index.html directly.
+
+This personal copy contains the full manuscript as local files. It isn't
+password-protected. Keep the ZIP and extracted folder private unless you
+intend to share the manuscripts.
